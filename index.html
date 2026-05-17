@@ -15,25 +15,28 @@
         <section class="board">
             <div id="todo" class="task-column">
                 <div class="heading">
-                    <div class="left">To Do</div>
-                    <div class="right">Count</div>
+                    <div class="left"><h2>To Do</h2></div>
+                    <div class="right"><h2>Count</h2></div>
                 </div>
+                <!--
+                
                 <div draggable="true" class="task">
                     <h2>Task 1</h2>
                     <p>Description for Task 1</p>
                     <button>Delete</button>
                 </div>
+            -->
             </div>
             <div id="progress"class="task-column" >
                 <div class="heading">
-                    <div class="left">In Progress</div>
-                    <div class="right">Count</div>
+                    <div class="left"><h2>In Progress</h2></div>
+                    <div class="right"><h2>Count</h2></div>
                 </div>
             </div>
             <div id="done" class="task-column">
                 <div class="heading">
-                    <div class="left">Done</div>
-                    <div class="right">Count</div>
+                    <div class="left"><h2>Done</h2></div>
+                    <div class="right"><h2>Count</h2></div>
                 </div>
             </div>
         </section>
@@ -44,8 +47,11 @@
         <div class="center">
         <input id="task-title-input" type="text" placeholder="Task Title"/>
 
-        <textarea id="task-desc-input"placeholder="Task Description"></textarea>
-        <button id="add-new-task" class="add-task-btn">Add Task</button>
+        <textarea id="task-desc-input" placeholder="Task Description"></textarea>
+        <div class="modal-actions">
+            <button id="cancel-new-task" class="cancel-task-btn">Cancel</button>
+            <button id="add-new-task" class="add-task-btn">Add Task</button>
+        </div>
         </div>
 
     </div>
